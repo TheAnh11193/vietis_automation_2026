@@ -1,0 +1,15 @@
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Log, report
+*.log
+logs/
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
