@@ -34,7 +34,7 @@ public class VariablesDemo {
         // 5. Hằng số: dùng final, viết hoa, không đổi được giá trị
         final String BASE_URL = "https://www.saucedemo.com";
         System.out.println("Trang test: " + BASE_URL);
-        // BASE_URL = "abc";   // bỏ comment dòng này sẽ báo lỗi biên dịch
+//         BASE_URL = "abc";   // bỏ comment dòng này sẽ báo lỗi biên dịch
 
         // 6. Đổi giá trị biến
         isLoggedIn = true;
